@@ -1,5 +1,7 @@
-import './js/storage.js';
-import './js/render-orders.js';
-import './js/countdown.js';
-import './js/check-order.js';
-import './js/send-orders.js';
+import { orders } from'./js/storage.js';
+import { renderOrders} from './js/render-orders.js';
+import { startDispatchCountdown} from './js/countdown.js';
+import from { setupOrderCheck} './js/check-order.js';
+import from { } './js/send-orders.js';
+
+renderOrders();
