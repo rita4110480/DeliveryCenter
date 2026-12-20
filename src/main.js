@@ -1,7 +1,9 @@
 import { orders } from'./js/storage.js';
 import { renderOrders} from './js/render-orders.js';
-import { startDispatchCountdown} from './js/countdown.js';
-import from { setupOrderCheck} './js/check-order.js';
-import from { } './js/send-orders.js';
+import { setupOrderCheck} from  './js/check-order.js';
+import { setupOrderDelivery } from './js/send-orders.js';
 
-renderOrders();
+
+renderOrders(orders);
+setupOrderCheck(orders);
+setupOrderDelivery(orders);
